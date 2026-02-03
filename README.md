@@ -21,4 +21,4 @@ Backend API for a simple social media app. Users can register, login, create pos
 ## Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/social-app-backend.git
+   git clone https://github.com/fareselbarkouky/social-app-backend.git
